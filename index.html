@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#29BAA8">
+<meta name="description" content="Clearday: track alcohol-free days, money saved and health milestones, with a private on-device coach.">
+<title>Clearday — Every alcohol-free day, counted.</title>
+<style>
+:root{--accent:#29BAA8;--link:#1B8577;--bg:#ffffff;--fg:#1d1d1f;--muted:#6e6e73;--card:#f5f5f7;--line:#d2d2d7}
+@media (prefers-color-scheme:dark){:root{--link:#3FD3C0;--bg:#000000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e;--line:#38383a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:24px 20px 64px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;color:var(--fg);text-decoration:none}
+.dot{width:28px;height:28px;border-radius:8px;background:var(--accent);display:inline-block}
+.lang{display:inline-flex;background:var(--card);border-radius:999px;padding:3px}
+.lang a{color:var(--fg);text-decoration:none;font-size:14px;font-weight:600;padding:5px 12px;border-radius:999px}
+.lang a:hover{background:var(--bg)}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:32px 0 6px}
+h2{font-size:22px;letter-spacing:-.01em;margin:32px 0 8px}
+h3{font-size:18px;margin:24px 0 6px}
+p,li{color:var(--fg)}
+.muted{color:var(--muted);font-size:15px}
+a{color:var(--link)}
+ul{padding-left:22px}
+section.lang-sec{scroll-margin-top:16px}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+.card{background:var(--card);border-radius:18px;padding:18px 20px;margin:14px 0}
+.card h3{margin-top:0}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+footer nav a{margin-right:16px}
+
+.hero{text-align:center;padding:48px 0 16px}
+.hero .icon{width:88px;height:88px;border-radius:22px;background:linear-gradient(160deg,#3FD3C0,#29BAA8 55%,#1B8577);margin:0 auto 20px;box-shadow:0 10px 30px rgba(41,186,168,.35)}
+.hero h1{font-size:48px;margin:0}
+.tagline{font-size:22px;color:var(--muted);margin:8px 0 28px}
+.btn{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:24px}
+@media (min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+.grid .card{margin:0}
+.badge{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-right:8px}
+.price{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.price:last-child{border-bottom:0}
+.price b{white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>Clearday</a>
+<nav class="lang" aria-label="Language / Dil"><a href="#en" hreflang="en">EN</a><a href="#tr" hreflang="tr">TR</a></nav>
+</header>
+
+<section id="en" class="lang-sec" lang="en">
+<div class="hero">
+<div class="icon" aria-hidden="true"></div>
+<h1>Clearday</h1>
+<p class="tagline">Every alcohol-free day, counted.</p>
+<a class="btn" href="#">Download on the App Store</a>
+<p class="muted">For iPhone with iOS 26 or later. 18+.</p>
+</div>
+<div class="grid">
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>Your progress, at a glance</h3><p>See your alcohol-free days, the money you&rsquo;ve saved, and the drinks and calories you&rsquo;ve avoided.</p></div>
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>Health milestones</h3><p>Follow general milestones as your alcohol-free streak grows.</p></div>
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>Widgets &amp; Live Activity</h3><p>Keep your counter on your Home Screen and Lock Screen with widgets and a Live Activity.</p></div>
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>A private AI coach</h3><p>Talk with a coach powered by Apple Intelligence that runs on your device. Conversations never leave your iPhone.</p></div>
+</div>
+<h2>Private by design</h2>
+<p>No account, no login, no ads, no tracking. Your data stays on your device.</p>
+<h2>Clearday Pro</h2>
+<div class="card">
+<div class="price"><span>Monthly<br><span class="muted">3-day free trial</span></span><b>$4.99/mo</b></div>
+<div class="price"><span>Yearly<br><span class="muted">3-day free trial</span></span><b>$29.99/yr</b></div>
+<div class="price"><span>Lifetime<br><span class="muted">One-time purchase</span></span><b>$49.99</b></div>
+</div>
+<p class="muted">Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. Manage them in your Apple Account settings. Prices may vary by region. Clearday is not medical advice; if you drink heavily every day, talk to a doctor before stopping.</p>
+</section>
+
+<hr>
+<section id="tr" class="lang-sec" lang="tr">
+<div class="hero">
+<div class="icon" aria-hidden="true"></div>
+<h1>Clearday</h1>
+<p class="tagline">Her alkolsüz gün sayılır.</p>
+<a class="btn" href="#">App Store&rsquo;dan İndir</a>
+<p class="muted">iOS 26 veya üzeri iPhone için. 18+.</p>
+</div>
+<div class="grid">
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>İlerlemen tek bakışta</h3><p>Alkolsüz günlerini, biriktirdiğin parayı, uzak durduğun içkileri ve kalorileri gör.</p></div>
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>Sağlık kilometre taşları</h3><p>Alkolsüz serin uzadıkça genel sağlık kilometre taşlarını takip et.</p></div>
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>Widget&rsquo;lar ve Canlı Etkinlik</h3><p>Sayacını widget&rsquo;lar ve Canlı Etkinlik ile Ana Ekranında ve Kilit Ekranında tut.</p></div>
+<div class="card"><h3><span class="badge" aria-hidden="true"></span>Sana özel yapay zekâ koçu</h3><p>Apple Intelligence ile cihazında çalışan bir koçla konuş. Sohbetlerin iPhone&rsquo;undan hiç çıkmaz.</p></div>
+</div>
+<h2>Gizlilik esas alınarak tasarlandı</h2>
+<p>Hesap yok, giriş yok, reklam yok, takip yok. Verilerin cihazında kalır.</p>
+<h2>Clearday Pro</h2>
+<div class="card">
+<div class="price"><span>Aylık<br><span class="muted">3 gün ücretsiz deneme</span></span><b>4,99 $/ay</b></div>
+<div class="price"><span>Yıllık<br><span class="muted">3 gün ücretsiz deneme</span></span><b>29,99 $/yıl</b></div>
+<div class="price"><span>Ömür Boyu<br><span class="muted">Tek seferlik satın alma</span></span><b>49,99 $</b></div>
+</div>
+<p class="muted">Abonelikler, dönem bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir. Aboneliklerini Apple Hesabı ayarlarından yönetebilirsin. Fiyatlar bölgeye göre değişebilir. Clearday tıbbi tavsiye değildir; her gün çok içiyorsan bırakmadan önce bir doktorla konuş.</p>
+</section>
+
+<footer>
+<nav><a href="index.html">Clearday</a><a href="privacy.html">Privacy / Gizlilik</a><a href="terms.html">Terms / Koşullar</a><a href="support.html">Support / Destek</a></nav>
+<p>&copy; 2026 Clearday. Contact / İletişim: <a href="mailto:hi@yagizgurbuz.com">hi@yagizgurbuz.com</a></p>
+</footer>
+</div>
+</body>
+</html>
